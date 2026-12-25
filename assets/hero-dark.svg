@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="818" height="214" viewBox="0 0 818 214" fill="none" role="img" aria-label="Raphael Dale Ogbac (b0urbonn) — Developer, educator, and cybersecurity practitioner from Marinduque, PH">
+  <defs>
+    <clipPath id="card-clip-dark">
+      <rect x="0.5" y="0.5" width="807" height="213" rx="16" />
+    </clipPath>
+    <style>
+      .eyebrow { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; font-size: 10.5px; font-weight: 600; letter-spacing: 0.9px; fill: #6B7670; }
+      .title { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 30px; font-weight: 700; letter-spacing: -0.7px; fill: #F2F5F3; }
+      .handle { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; font-size: 14px; font-weight: 500; letter-spacing: 0px; fill: #4ADE80; }
+      .bio { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 14px; font-weight: 400; fill: #9CA7A1; }
+      .spec-k { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; font-size: 9.5px; font-weight: 600; letter-spacing: 0.9px; fill: #6B7670; }
+      .spec-v { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 12.5px; font-weight: 500; fill: #F2F5F3; }
+      @keyframes breathe {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.45; }
+      }
+      .dot-live { animation: breathe 3.2s ease-in-out infinite; }
+      .pulse-slow { animation: breathe 4.8s ease-in-out infinite; }
+      @media (prefers-reduced-motion: reduce) {
+        .dot-live, .pulse-slow { animation: none; }
+      }
+    </style>
+  </defs>
+
+  <g transform="translate(5, 0)">
+    <g clip-path="url(#card-clip-dark)">
+      <rect x="0" y="0" width="808" height="214" fill="#121614" />
+      <rect x="0" y="148" width="808" height="66" fill="#0E1210" />
+      <line x1="0" y1="148" x2="808" y2="148" stroke="#1D2420" stroke-width="1" />
+      <line x1="278" y1="162" x2="278" y2="200" stroke="#1D2420" stroke-width="1" />
+      <line x1="528" y1="162" x2="528" y2="200" stroke="#1D2420" stroke-width="1" />
+
+      <!-- Eyebrow + live status dot -->
+      <circle cx="36" cy="40" r="3.5" fill="#22C55E" class="dot-live" />
+      <text x="48" y="43.5" class="eyebrow">MARINDUQUE, PH  ·  DEV · EDUCATOR · CYBERSECURITY</text>
+
+      <!-- Display name + handle -->
+      <text x="32" y="84" class="title">Raphael Dale Ogbac<tspan dx="10" class="handle">@b0urbonn</tspan></text>
+
+      <!-- Bio -->
+      <text x="32" y="114" class="bio">Building applied AI apps, mobile &amp; web software, and civic tech.</text>
+
+      <!-- Subtle right-side pixel matrix motif -->
+      <rect x="592" y="33" width="12" height="12" rx="3" fill="#171D1A" />
+      <rect x="609" y="33" width="12" height="12" rx="3" fill="#171D1A" />
+      <rect x="626" y="33" width="12" height="12" rx="3" fill="#192B20" />
+      <rect x="643" y="33" width="12" height="12" rx="3" fill="#171D1A" />
+      <rect x="660" y="33" width="12" height="12" rx="3" fill="#171D1A" />
+      <rect x="677" y="33" width="12" height="12" rx="3" fill="#171D1A" />
+      <rect x="694" y="33" width="12" height="12" rx="3" fill="#192B20" />
+      <rect x="711" y="33" width="12" height="12" rx="3" fill="#1E462E" />
+      <rect x="728" y="33" width="12" height="12" rx="3" fill="#171D1A" />
+      <rect x="745" y="33" width="12" height="12" rx="3" fill="#192B20" />
+      <rect x="762" y="33" width="12" height="12" rx="3" fill="#171D1A" />
+      <rect x="592" y="50" width="12" height="12" rx="3" fill="#171D1A" />
+      <rect x="609" y="50" width="12" height="12" rx="3" fill="#192B20" />
+      <rect x="626" y="50" width="12" height="12" rx="3" fill="#1E462E" />
+      <rect x="643" y="50" width="12" height="12" rx="3" fill="#192B20" />
+      <rect x="660" y="50" width="12" height="12" rx="3" fill="#171D1A" />
+      <rect x="677" y="50" width="12" height="12" rx="3" fill="#192B20" />
+      <rect x="694" y="50" width="12" height="12" rx="3" fill="#171D1A" />
+      <rect x="711" y="50" width="12" height="12" rx="3" fill="#192B20" />
+      <rect x="728" y="50" width="12" height="12" rx="3" fill="#1E462E" />
+      <rect x="745" y="50" width="12" height="12" rx="3" fill="#171D1A" />
+      <rect x="762" y="50" width="12" height="12" rx="3" fill="#171D1A" />
+      <rect x="592" y="67" width="12" height="12" rx="3" fill="#192B20" />
+      <rect x="609" y="67" width="12" height="12" rx="3" fill="#171D1A" />
+      <rect x="626" y="67" width="12" height="12" rx="3" fill="#192B20" />
+      <rect x="643" y="67" width="12" height="12" rx="3" fill="#22C55E" class="pulse-slow" />
+      <rect x="660" y="67" width="12" height="12" rx="3" fill="#1E462E" />
+      <rect x="677" y="67" width="12" height="12" rx="3" fill="#171D1A" />
+      <rect x="694" y="67" width="12" height="12" rx="3" fill="#192B20" />
+      <rect x="711" y="67" width="12" height="12" rx="3" fill="#171D1A" />
+      <rect x="728" y="67" width="12" height="12" rx="3" fill="#22C55E" class="pulse-slow" />
+      <rect x="745" y="67" width="12" height="12" rx="3" fill="#192B20" />
+      <rect x="762" y="67" width="12" height="12" rx="3" fill="#171D1A" />
+      <rect x="592" y="84" width="12" height="12" rx="3" fill="#171D1A" />
+      <rect x="609" y="84" width="12" height="12" rx="3" fill="#192B20" />
+      <rect x="626" y="84" width="12" height="12" rx="3" fill="#171D1A" />
+      <rect x="643" y="84" width="12" height="12" rx="3" fill="#192B20" />
+      <rect x="660" y="84" width="12" height="12" rx="3" fill="#192B20" />
+      <rect x="677" y="84" width="12" height="12" rx="3" fill="#1E462E" />
+      <rect x="694" y="84" width="12" height="12" rx="3" fill="#22C55E" class="pulse-slow" />
+      <rect x="711" y="84" width="12" height="12" rx="3" fill="#192B20" />
+      <rect x="728" y="84" width="12" height="12" rx="3" fill="#171D1A" />
+      <rect x="745" y="84" width="12" height="12" rx="3" fill="#1E462E" />
+      <rect x="762" y="84" width="12" height="12" rx="3" fill="#192B20" />
+      <rect x="592" y="101" width="12" height="12" rx="3" fill="#171D1A" />
+      <rect x="609" y="101" width="12" height="12" rx="3" fill="#171D1A" />
+      <rect x="626" y="101" width="12" height="12" rx="3" fill="#192B20" />
+      <rect x="643" y="101" width="12" height="12" rx="3" fill="#171D1A" />
+      <rect x="660" y="101" width="12" height="12" rx="3" fill="#192B20" />
+      <rect x="677" y="101" width="12" height="12" rx="3" fill="#171D1A" />
+      <rect x="694" y="101" width="12" height="12" rx="3" fill="#192B20" />
+      <rect x="711" y="101" width="12" height="12" rx="3" fill="#1E462E" />
+      <rect x="728" y="101" width="12" height="12" rx="3" fill="#192B20" />
+      <rect x="745" y="101" width="12" height="12" rx="3" fill="#171D1A" />
+      <rect x="762" y="101" width="12" height="12" rx="3" fill="#171D1A" />
+
+      <!-- Bottom Swiss spec strip -->
+      <text x="32" y="172" class="spec-k">FOCUS</text>
+      <text x="32" y="193" class="spec-v">Applied AI · Mobile · Civic Tech</text>
+
+      <text x="300" y="172" class="spec-k">TEAMS</text>
+      <text x="300" y="193" class="spec-v">Pixel6 · WarMachines.exe</text>
+
+      <text x="550" y="172" class="spec-k">STACK</text>
+      <text x="550" y="193" class="spec-v">TS · Python · Swift · Kotlin · Dart</text>
+    </g>
+
+    <rect x="0.5" y="0.5" width="807" height="213" rx="16" stroke="#222A25" stroke-width="1" />
+  </g>
+</svg>

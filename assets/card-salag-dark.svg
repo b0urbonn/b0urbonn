@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="407" height="138" viewBox="0 0 407 138" fill="none" role="img" aria-label="Salag — Offline PH SMS scam checker &amp; live call deepfake guard">
+  <defs>
+    <style>
+      .cat { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; font-size: 9.5px; font-weight: 600; letter-spacing: 0.9px; fill: #4ADE80; }
+      .name { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 17.5px; font-weight: 650; letter-spacing: -0.35px; fill: #F2F5F3; }
+      .desc { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 12.5px; font-weight: 400; fill: #9CA7A1; }
+      .tech { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; font-size: 10.5px; font-weight: 500; fill: #6B7670; }
+    </style>
+  </defs>
+
+  <g transform="translate(5, 5)">
+    <rect x="0.5" y="0.5" width="396" height="127" rx="14" fill="#121614" stroke="#222A25" stroke-width="1" />
+
+    <!-- Category eyebrow -->
+    <text x="24" y="30" class="cat">ON-DEVICE AI</text>
+
+    <!-- Crisp geometric top-right external arrow -->
+    <path d="M364 28L372 20M372 20H366M372 20V26" stroke="#6B7670" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+
+    <!-- Project title & concise description -->
+    <text x="24" y="57" class="name">Salag</text>
+    <text x="24" y="79" class="desc">Offline PH SMS scam checker &amp; live call deepfake guard</text>
+
+    <!-- Subtle bottom divider + tech meta -->
+    <line x1="24" y1="96" x2="373" y2="96" stroke="#1D2420" stroke-width="1" />
+    <circle cx="28" cy="111.5" r="3" fill="#38BDF8" />
+    <text x="39" y="115" class="tech">Flutter · Dart · Android</text>
+  </g>
+</svg>
